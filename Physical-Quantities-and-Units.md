@@ -1,58 +1,58 @@
 Numerical values of physical quantities are represented using SI units. The following table lists the physical quantities and their units. 
 
-| Ifc Measure                          | Physical Quantity             | Unit         | Unit Symbol |
-| ------------------------------------ | ----------------------------- | ------------ | ----------- |
-| IfcAreaDensityMeasure                | Area density                  |              | Kg/m2       |
-| IfcAreaMeasure                       | Area                          | square meter | m2          |
-| IfcDynamicViscosityMeasure           | Dynamic viscosity             |              | Pa s        |
-| IfcElectricCapacitanceMeasure        | Electric capacitance          | farad        | F           |
-| IfcElectricChargeMeasure             | Electric charge               | coulomb      | C           |
-| IfcElectricConductanceMeasure        | Electric conductance          | siemens      | S           |
-| IfcElectricCurrentMeasure            | Electric current              | ampere       | A           |
-| IfcElectricResistanceMeasure         | Electric resistance           | ohm          | Ω           |
-| IfcElectricVoltageMeasure            | Electric voltage              | volt         | V           |
-| IfcEnergyMeasure                     | Energy                        | joule        | J           |
-| IfcForceMeasure                      | Force                         | newton       | N           |
-| IfcFrequencyMeasure                  | Frequency                     | hertz        | Hz          |
-| IfcHeatFluxDensityMeasure            | Heat flux density             |              | W/m2        |
-| IfcHeatingValueMeasure               | Heating                       |              | J/Kg        |
-| IfcIlluminanceMeasure                | Illuminance                   | lux          | lx          |
-| IfcIonConcentrationMeasure           | Ion concentration measure     |              | Kg/m3       |
-| IfcIsothermalMoistureCapacityMeasure | Iso thermal moisture capacity |              | m3/Kg       |
-| IfcLengthMeasure                     | Length                        | meter        | m           |
-| IfcLinearVelocityMeasure             | Speed                         |              | m/s         |
-| IfcLuminousFluxMeasure               | Luminous flux                 | Lumen        | lm          |
-| IfcLuminousIntensityMeasure          | Luminous intensity            | candela      | cd          |
-| IfcMassDensityMeasure                | Mass density                  |              | Kg/m3       |
-| IfcMassFlowRateMeasure               | Mass flow rate                |              | Kg/s        |
-| IfcMassMeasure                       | Mass                          | kilogram     | Kg          |
-| IfcMassPerLengthMeasure              | Mass per length               |              | Kg/m        |
-| IfcModulusOfElasticityMeasure        | Modulus of elasticity         |              | N/m2        |
-| IfcMoistureDiffusivityMeasure        | Moisture diffusivity          |              | m3/s        |
-| IfcMolecularWeightMeasure            | Molecular weight              |              | Kg/mole     |
-| IfcMomentOfInertiaMeasure            | Moment of inertia             |              | m4          |
-| IfcPHMeasure                         | PH                            |              | PH          |
-| IfcPlanarForceMeasure                | Planar force                  |              | Pa          |
-| IfcPlaneAngleMeasure                 | Angle                         | radian       | rad         |
-| IfcPlaneAngleMeasure                 | Plane angle                   | radian       | rad         |
-| IfcPowerMeasure                      | Power                         | watt         | W           |
-| IfcPressureMeasure                   | Pressure                      | pascal       | Pa          |
-| IfcRadioActivityMeasure              | Radio activity                | Becqurel     | Bq          |
-| IfcRatioMeasure                      | Ratio                         | Percent      | %           |
-| IfcRotationalFrequencyMeasure        | Rotational frequency          | hertz        | Hz          |
-| IfcSectionModulusMeasure             | Section modulus               |              | m3          |
-| IfcSoundPowerMeasure                 | Sound power                   | decibel      | db          |
-| IfcSoundPressureMeasure              | Sound pressure                | decibel      | db          |
-| IfcSpecificHeatCapacityMeasure       | Specific heat capacity        |              | J/Kg K      |
-| IfcTemperatureRateOfChangeMeasure    | Temperature rate of change    |              | K/s         |
-| IfcThermalConductivityMeasure        | Thermal conductivity          |              | W/m K       |
-| IfcThermodynamicTemperatureMeasure   | Temperature                   | kelvin       | K           |
-| IfcTimeMeasure                       | Time                          | second       | s           |
-| IfcTorqueMeasure                     | Torque                        |              | N m         |
-| IfcVaporPermeabilityMeasure          | Vapor permeability            |              | Kg / s m Pa |
-| IfcVolumeMeasure                     | Volume                        | cubic meter  | m3          |
-| IfcVolumetricFlowRateMeasure         | Volumetric flow rate          |              | m3/s        |
-| IfcWarpingConstantMeasure            | Warping constant              |              | m6          |
+| Physical Quantity             | Ifc Measure                          | dimensional exponents   | QUDT                                  | Unit         | Unit Symbol |
+| ----------------------------- | ------------------------------------ | ----------------------- | ------------------------------------- | ------------ | ----------- |
+| Area density                  | IfcAreaDensityMeasure                |                         | quantitykind:MassPerArea              |              | Kg/m2       |
+| Area                          | IfcAreaMeasure                       | (2, 0, 0, 0, 0, 0, 0)    | quantitykind:Area                     | square meter | m2          |
+| Dynamic viscosity             | IfcDynamicViscosityMeasure           |                         | quantitykind:DynamicViscosity         |              | Pa s        |
+| Electric capacitance          | IfcElectricCapacitanceMeasure        | (-2, 1, 4, 1, 0, 0, 0)  | quantitykind:Capacitance              | farad        | F           |
+| Electric charge               | IfcElectricChargeMeasure             | (0, 0, 1, 1, 0, 0, 0)   | quantitykind:ElectricCharge           | coulomb      | C           |
+| Electric conductance          | IfcElectricConductanceMeasure        | (-2, -1, 3, 2, 0, 0, 0) | quantitykind:ElectricConductivity     | siemens      | S           |
+| Electric current              | IfcElectricCurrentMeasure            | (0, 0, 0, 1, 0, 0, 0)   | quantitykind:ElectricCurrent          | ampere       | A           |
+| Electric resistance           | IfcElectricResistanceMeasure         | (2, 1, -3, -2, 0, 0, 0) | quantitykind:Resistance               | ohm          | Ω           |
+| Electric voltage              | IfcElectricVoltageMeasure            | (2, 1, -3, -1, 0, 0, 0  | quantitykind:Voltage                  | volt         | V           |
+| Energy                        | IfcEnergyMeasure                     | (2, 1, -2, 0, 0, 0, 0)  | quantitykind:Energy                   | joule        | J           |
+| Force                         | IfcForceMeasure                      | (1, 1, -2, 0, 0, 0, 0)  | quantitykind:Force                    | newton       | N           |
+| Frequency                     | IfcFrequencyMeasure                  | (0, 0, -1, 0, 0, 0, 0)  | quantitykind:Frequency                | hertz        | Hz          |
+| Heat flux density             | IfcHeatFluxDensityMeasure            |                         | quantitykind:HeatFluxDensity          |              | W/m2        |
+| Heating                       | IfcHeatingValueMeasure               |                         | quantitykind:HeatCapacity             |              | J/K         |
+| Illuminance                   | IfcIlluminanceMeasure                | (-2, 0, 0, 0, 0, 0, 1)  | quantitykind:Illuminance              | lux          | lx          |
+| Ion concentration measure     | IfcIonConcentrationMeasure           |                         | quantitykind:IonDensity               |              | Kg/m3       |
+| Iso thermal moisture capacity | IfcIsothermalMoistureCapacityMeasure |                         |                                       |              | m3/Kg       |
+| Length                        | IfcLengthMeasure                     | (1, 0, 0, 0, 0, 0, 0)   | quantitykind:Length                   | meter        | m           |
+| Speed                         | IfcLinearVelocityMeasure             |                         | quantitykind:Speed                    |              | m/s         |
+| Luminous flux                 | IfcLuminousFluxMeasure               | (0, 0, 0, 0, 0, 0, 1)   | quantitykind:LuminousFlux             | Lumen        | lm          |
+| Luminous intensity            | IfcLuminousIntensityMeasure          | (0, 0, 0, 0, 0, 0, 1)   | quantitykind:LuminousIntensity        | candela      | cd          |
+| Mass density                  | IfcMassDensityMeasure                |                         | quantitykind:MassDensity              |              | Kg/m3       |
+| Mass flow rate                | IfcMassFlowRateMeasure               |                         | quantitykind:MassFlowRate             |              | Kg/s        |
+| Mass                          | IfcMassMeasure                       | (0, 1, 0, 0, 0, 0, 0)   | quantitykind:Mass                     | kilogram     | Kg          |
+| Mass per length               | IfcMassPerLengthMeasure              |                         | quantitykind:MassPerLength            |              | Kg/m        |
+| Modulus of elasticity         | IfcModulusOfElasticityMeasure        |                         | quantitykind:ModulusOfElasticity      |              | N/m2        |
+| Moisture diffusivity          | IfcMoistureDiffusivityMeasure        |                         |                                       |              | m3/s        |
+| Molecular weight              | IfcMolecularWeightMeasure            |                         | quantitykind:MolarMass                |              | Kg/mole     |
+| Moment of inertia             | IfcMomentOfInertiaMeasure            |                         | quantitykind:MomentOfInertia          |              | m4          |
+| PH                            | IfcPHMeasure                         |                         |                                       |              | PH          |
+| Planar force                  | IfcPlanarForceMeasure                |                         | quantitykind:ForcePerArea             |              | Pa          |
+| Angle                         | IfcPlaneAngleMeasure                 |                         | quantitykind:Angle                    | radian       | rad         |
+| Plane angle                   | IfcPlaneAngleMeasure                 | (0, 0, 0, 0, 0, 0, 0)   | quantitykind:PlaneAngle               | radian       | rad         |
+| Power                         | IfcPowerMeasure                      | (2, 1, -3, 0, 0, 0, 0   | quantitykind:Power                    | watt         | W           |
+| Pressure                      | IfcPressureMeasure                   | (-1, 1, -2, 0, 0, 0, 0) | quantitykind:Pressure                 | pascal       | Pa          |
+| Radio activity                | IfcRadioActivityMeasure              | (0, 0, -1, 0, 0, 0, 0)  | quantitykind:Activity                 | Becqurel     | Bq          |
+| Ratio                         | IfcRatioMeasure                      |                         | quantitykind:DimensionlessRatio       | Percent      | %           |
+| Rotational frequency          | IfcRotationalFrequencyMeasure        |                         |                                       | hertz        | Hz          |
+| Section modulus               | IfcSectionModulusMeasure             |                         | quantitykind:SectionModulus           |              | m3          |
+| Sound power                   | IfcSoundPowerMeasure                 |                         | quantitykind:SoundPowerLevel          | decibel      | db          |
+| Sound pressure                | IfcSoundPressureMeasure              |                         | quantitykind:SoundPressure            | decibel      | db          |
+| Specific heat capacity        | IfcSpecificHeatCapacityMeasure       |                         | quantitykind:SpecificHeatCapacity     |              | J/Kg K      |
+| Temperature rate of change    | IfcTemperatureRateOfChangeMeasure    |                         | quantitykind:TemperaturePerTime       |              | K/s         |
+| Thermal conductivity          | IfcThermalConductivityMeasure        |                         | quantitykind:ThermalConductivity      |              | W/m K       |
+| Temperature                   | IfcThermodynamicTemperatureMeasure   | (0, 0, 0, 0, 1, 0, 0)   | quantitykind:ThermodynamicTemperature | kelvin       | K           |
+| Time                          | IfcTimeMeasure                       | (0, 0, 1, 0, 0, 0, 0)   | quantitykind:Time                     | second       | s           |
+| Torque                        | IfcTorqueMeasure                     |                         | quantitykind:Torque                   |              | N m         |
+| Vapor permeability            | IfcVaporPermeabilityMeasure          |                         |                                       |              | Kg / s m Pa |
+| Volume                        | IfcVolumeMeasure                     | (3, 0, 0, 0, 0, 0, 0)   | quantitykind:Volume                   | cubic meter  | m3          |
+| Volumetric flow rate          | IfcVolumetricFlowRateMeasure         |                         | quantitykind:VolumeFlowRate           |              | m3/s        |
+
 
 In software values are typically presented in local units. The following table lists some examples how things are represented to the user and how they are represented in IDS.
 
